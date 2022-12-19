@@ -1,8 +1,9 @@
 > Creating Managed Object
 with JSON file as a reference
+updated: 2022/12/19
 
 
-### JSON File
+## JSON File
 The JSON file is located on: _C:\irs\srt-clicky\mo_validation_  
 ![image](https://user-images.githubusercontent.com/42441496/208361898-5559c139-f2a0-43f2-a330-646b08b2939f.png)
 
@@ -39,8 +40,20 @@ The keys required are:
 }
 ```
 
-### Required Fields
+## Required Fields
 The Required Fields:
 - Loc Code
 - RND/CIQ File
 - Region
+
+## How To
+1. The required fields are fulfilled, then click "Get Data" (steps 4)
+2. The tool will provide Site Ids (based on the RND file) and the JSON Reference (based on the JSON file above)
+![image](https://user-images.githubusercontent.com/42441496/208363270-b81252d1-171f-4350-9d88-2fd991bbcd0c.png)
+3. Select "Site Id" and the "JSON Reference"
+4. Click "Create MO Script"
+![image](https://user-images.githubusercontent.com/42441496/208363533-9ebbf3fa-69c9-4c3a-bf86-ed7d7c07465f.png)
+5. Message box completed will be shown and the "OK" Button will open the folder that consists of the scripts
+![image](https://user-images.githubusercontent.com/42441496/208363757-9f0a8439-960e-4d64-813b-c36927cb1548.png)
+
+
