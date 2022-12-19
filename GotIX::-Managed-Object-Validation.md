@@ -1,0 +1,39 @@
+> Creating Managed Object
+with JSON file as a reference
+
+
+**# JSON File**  
+The JSON file is located on: _C:\irs\srt-clicky\mo_validation_  
+![image](https://user-images.githubusercontent.com/42441496/208360569-d10c66ec-e79c-4bf6-be29-c01fb6888771.png)
+
+The keys required are:
+- "pre_script": use to print a pre-script like starting a log, etc
+- "post_script": use to close a log or other hard coded script
+- "script_number": use to identify the number of the script (.mos)
+- "create_mo: use to put the key-value of MO and the Crn/ other Script
+
+```JSON
+{
+    "pre_script": [
+        "l mkdir $SITENAME_Execution",
+        "$timeCheck = `date \"+%y%m%d_%H%M%S\"`",
+        "l+ $SITENAME_Execution/$SITENAME_Exe_MoDefinition_$timeCheck.log",
+        "",
+        "gs+",
+        "alt",
+        "",
+        ""
+    ],
+    "post_script": ["", "l-", "", "gs-", "alt"],
+    "script_number": "00",
+    "create_mo": {
+        "ENodeBFunction=1,SubscriberGroupProfile=FWA": [
+            "crn ENodeBFunction=1,SubscriberGroupProfile=FWA",
+            "end",
+            "else",
+            "fi",
+            ""
+        ]
+    }
+}
+```
