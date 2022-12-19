@@ -4,3 +4,4 @@ __General Information__
 __Tutorial__
 * [CIQ Audit](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit)
 * [GotIX](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX)
+  * [Managed Object Validation](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX::-Managed-Object-Validation)
