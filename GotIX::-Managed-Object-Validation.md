@@ -12,7 +12,7 @@ The keys required are:
 - "pre_script": use to print a pre-script like starting a log, etc
 - "post_script": use to close a log or other hard-coded script
 - "script_number": use to identify the number of the script (.mos)
-- "create_mo: use to put the key value of MO and the Crn/ other Script
+- "create_mo": use to put the key value of MO and the Crn/ other Script
 
 ```JSON
 {
