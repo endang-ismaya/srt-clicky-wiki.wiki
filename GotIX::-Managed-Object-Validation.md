@@ -2,15 +2,16 @@
 with JSON file as a reference
 
 
-**# JSON File**  
+### JSON File
 The JSON file is located on: _C:\irs\srt-clicky\mo_validation_  
-![image](https://user-images.githubusercontent.com/42441496/208360569-d10c66ec-e79c-4bf6-be29-c01fb6888771.png)
+![image](https://user-images.githubusercontent.com/42441496/208361898-5559c139-f2a0-43f2-a330-646b08b2939f.png)
+
 
 The keys required are:
 - "pre_script": use to print a pre-script like starting a log, etc
-- "post_script": use to close a log or other hard coded script
+- "post_script": use to close a log or other hard-coded script
 - "script_number": use to identify the number of the script (.mos)
-- "create_mo: use to put the key-value of MO and the Crn/ other Script
+- "create_mo: use to put the key value of MO and the Crn/ other Script
 
 ```JSON
 {
@@ -37,3 +38,9 @@ The keys required are:
     }
 }
 ```
+
+### Required Fields
+The Required Fields:
+- Loc Code
+- RND/CIQ File
+- Region
