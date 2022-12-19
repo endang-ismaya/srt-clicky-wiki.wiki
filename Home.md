@@ -1,4 +1,4 @@
-# Welcome to the SRT-Clicky wiki!
+### Welcome to the SRT-Clicky wiki!
 
 This is the official SRT-Clicky documentation.
 
