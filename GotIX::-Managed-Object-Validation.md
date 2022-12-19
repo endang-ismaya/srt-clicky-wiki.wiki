@@ -47,11 +47,11 @@ The Required Fields:
 - Region
 
 ## How To
-1. The required fields are fulfilled, then click "Get Data" (steps 4)
+1. The required fields are fulfilled, then click "Get Data" (step 4)
 2. The tool will provide Site Ids (based on the RND file) and the JSON Reference (based on the JSON file above)
 ![image](https://user-images.githubusercontent.com/42441496/208363270-b81252d1-171f-4350-9d88-2fd991bbcd0c.png)
-3. Select "Site Id" and the "JSON Reference"
-4. Click "Create MO Script"
+3. Select "Site Id" and the "JSON Reference" (steps 5 & 6)
+4. Click "Create MO Script" (step 7)
 ![image](https://user-images.githubusercontent.com/42441496/208363533-9ebbf3fa-69c9-4c3a-bf86-ed7d7c07465f.png)
 5. Message box completed will be shown and the "OK" Button will open the folder that consists of the scripts
 ![image](https://user-images.githubusercontent.com/42441496/208363757-9f0a8439-960e-4d64-813b-c36927cb1548.png)
