@@ -1,5 +1,5 @@
 > Creating Managed Object
-with JSON file as a reference
+with JSON file as a reference  
 updated: 2022/12/19
 
 
