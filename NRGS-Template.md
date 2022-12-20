@@ -6,8 +6,8 @@ updated: 2022/12/20
 - Old GS
 
 ## How To
-1. Select the new NRGS
-2. Select the old NRGS
+1. Select the old NRGS
+2. Select the new NRGS
 3. Run Compare Now!
 ![image](https://user-images.githubusercontent.com/42441496/208693545-bd23c482-3109-4185-9ac9-0ece28fc1690.png)
 
