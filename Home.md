@@ -8,6 +8,7 @@ SRT-Clicky is a combined tool that consists of:
 - GOTIX: use to create scripts for IX (Integration) New Site with RND as the Reference
 - CIQ AUDIT: use to perform parameter audit with RND
 - ALIGNM3: use to create the scripts for setting parameters, relations, and missing Managed Object based on desired templates
+- GS vs GS: use to compare GS versions to get the discrepancies between the legacy and new GS
  
 If you find a bug, ideas or improvements please report it to [srtclicky-issues](https://github.com/endang-ismaya/srt-clicky-wiki/issues)
 
