@@ -2,10 +2,12 @@
 - [x] CIQ and latest modump audit (comparison)
 
 # Steps
-1. [Modump to Log](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation---Modump-to-Log)  
-2. [Log into Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation-Log-into-Template)  
-3. Run CIQ Audit  
+1. [Create Logs](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation---Modump-to-Log)  
+2. [Create Modump Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation-Log-into-Template)  
+3. Run Audit  
+
+<img src="https://user-images.githubusercontent.com/42441496/210170047-487548e3-8e14-4560-99b3-953bcd63ae2a.png" alt="drawing" width="400"/>
 
 # Preview
-<img src="https://user-images.githubusercontent.com/42441496/210168081-e6761908-5ba7-4174-a01e-eec2a9e13860.png" alt="drawing" width="600"/>
+<img src="https://user-images.githubusercontent.com/42441496/210170034-fc9079c4-3c17-453a-9f79-6f5298fbedc8.png" alt="drawing" width="700"/>
 
