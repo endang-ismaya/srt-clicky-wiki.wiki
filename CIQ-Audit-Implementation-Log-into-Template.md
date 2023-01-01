@@ -1,7 +1,7 @@
 ## Steps
 CIQ Audit has 3 steps to implement
 1. [Modump to Log](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation---Modump-to-Log/)  
-2. Log into the template
+2. [Log into the template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation-Log-into-Template)
 3. Run CIQ Audit
 
 ![image](https://user-images.githubusercontent.com/42441496/210168100-5b552c29-a0d6-448c-b904-29de096a9951.png)
