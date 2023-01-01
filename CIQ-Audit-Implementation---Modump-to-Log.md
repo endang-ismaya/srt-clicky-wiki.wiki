@@ -4,7 +4,7 @@ CIQ Audit has 3 steps to implement
 2. Log into the template
 3. Run CIQ Audit
 
-![image](https://user-images.githubusercontent.com/42441496/210167264-37288248-d456-4a74-923b-d726e89eeb45.png)
+![image](https://user-images.githubusercontent.com/42441496/210168100-5b552c29-a0d6-448c-b904-29de096a9951.png)
 
 ## 1. Modump to Log
 This step will run moshell commands to create logs files needed for the Audit through modumps (using mobatch offline) 
