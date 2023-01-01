@@ -1,4 +1,4 @@
-**Tool Functions:**
+# Tool Functions:
 
 - [x] NRGSTemplate version compare
 - [ ] LteMaster version compare
