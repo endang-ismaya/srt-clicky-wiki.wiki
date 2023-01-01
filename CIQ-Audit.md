@@ -7,5 +7,5 @@
 3. Run CIQ Audit  
 
 # Preview
-![image](https://user-images.githubusercontent.com/42441496/210168081-e6761908-5ba7-4174-a01e-eec2a9e13860.png)
+<img src="https://user-images.githubusercontent.com/42441496/210168081-e6761908-5ba7-4174-a01e-eec2a9e13860.png" alt="drawing" width="600"/>
 
