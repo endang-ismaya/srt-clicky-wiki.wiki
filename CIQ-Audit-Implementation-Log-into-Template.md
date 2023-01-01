@@ -1,0 +1,26 @@
+## Steps
+CIQ Audit has 3 steps to implement
+1. [Modump to Log](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation---Modump-to-Log/)  
+2. Log into the template
+3. Run CIQ Audit
+
+![image](https://user-images.githubusercontent.com/42441496/210168100-5b552c29-a0d6-448c-b904-29de096a9951.png)
+
+## 2. Log into the template
+This will convert the logs created from the first step into a .xlsx file.
+
+### Required Fields
+- Modump's folder
+- Site list
+
+### How To
+3. Click "Log in to Template"  
+4. The tool will show a message where the modump's data file is created  
+5. Modump's Data field will automatically put the newly created file
+![image](https://user-images.githubusercontent.com/42441496/210168511-6e5a59c9-d813-4b8f-bad4-7495cadabf4f.png)
+
+**File Preview**  
+![image](https://user-images.githubusercontent.com/42441496/210168662-fdbb20df-61b3-4cb0-9af3-d3eea1d9219b.png)
+
+**File Preview**  
+![image](https://user-images.githubusercontent.com/42441496/210168937-efb74a30-3dc8-4466-ae9c-b3888016cf5a.png)
