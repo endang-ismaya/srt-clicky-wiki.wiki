@@ -4,6 +4,7 @@ __General Information__
 __Tutorial__
 * [CIQ Audit](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit)
   * [1. Modump-to-Log](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation---Modump-to-Log)
+  * [2. Log into Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation-Log-into-Template)
 * [GotIX](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX)
   * [Managed-Object Validation](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX::-Managed-Object-Validation)
 * [GS vs GS](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GS-vs-GS)
