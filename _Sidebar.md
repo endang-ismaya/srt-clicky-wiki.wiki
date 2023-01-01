@@ -1,5 +1,6 @@
 __General Information__
 * [Home](https://github.com/endang-ismaya/srt-clicky-wiki/wiki)
+* [Update Notification](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Update-Notifications)
 
 __Tutorial__
 * [CIQ Audit](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit)
