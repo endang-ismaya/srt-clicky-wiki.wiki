@@ -12,5 +12,4 @@ SRT-Clicky is a combined tool that consists of:
  
 If you find a bug, ideas or improvements please report it to [srtclicky-issues](https://github.com/endang-ismaya/srt-clicky-wiki/issues)
 
-
-![image](https://user-images.githubusercontent.com/42441496/208359724-ecd35330-e5d1-447c-9031-6de6bd76a5e3.png)
+<img src="https://user-images.githubusercontent.com/42441496/210170148-ce9d1e31-58b7-4494-ac45-1130c4bb0210.png" alt="drawing" width="800"/>
