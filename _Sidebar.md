@@ -9,3 +9,5 @@ __Tutorial__
   * [Managed-Object Validation](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX::-Managed-Object-Validation)
 * [GS vs GS](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GS-vs-GS)
   * [NRGS Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/NRGS-Template)
+
+__Change logs__
