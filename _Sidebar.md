@@ -13,6 +13,6 @@ __Tutorial__
 * [GS vs GS](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GS-vs-GS)
   * [NRGS Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/NRGS-Template)
 
-__Change logs__
+__Changes logs__
 * [2023](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Changes-2023)
 * [2022](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Changes-2022)
