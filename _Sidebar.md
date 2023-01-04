@@ -14,6 +14,7 @@ __Tutorial__
   * [Progress Status](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX-Progress-Status)
   * [Managed-Object Validation](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GotIX::-Managed-Object-Validation)
 * [GS vs GS](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GS-vs-GS)
+  * [Progress Status](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GS-vs-GS-Progress-Status)
   * [NRGS Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/NRGS-Template)
 
 __Changes logs__
