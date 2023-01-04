@@ -3,6 +3,8 @@ __General Information__
 * [Update Notification](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Update-Notifications)
 
 __Tutorial__
+* [SRT Audit](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/SRT-Audit)
+  * [Progress Status](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/SRT-Audit-Progress-Status)
 * [CIQ Audit](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit)
   * [Progress Status](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Progress-Status)
   * [Create Logs](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/CIQ-Audit-Implementation-::-Create-Logs)  
