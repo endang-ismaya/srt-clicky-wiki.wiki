@@ -5,7 +5,7 @@
 - Add New ComboBox Selection
   - Site Build => InBuilding, Outdoor
   - Site Type => Macro, Small Cell, Pico Cell, DAS, Dot Cell
-  - FWA Option => Non_FWA, FWA_Option1, FWA_Option2, FWA_Option3, FWA_Option4 (Has no connect to any suffix yet)
+  - FWA Option => Non_FWA, FWA_Option1, FWA_Option2, FWA_Option3, FWA_Option4 (Has no connection to any suffix yet)
 ![image](https://user-images.githubusercontent.com/42441496/211316035-e7f2c925-ba50-4eec-b659-7a217a749a62.png)
 
 
