@@ -1,3 +1,15 @@
+## 2023/01/09 @v1.3.9
+> SRT
+- Add New Step __LteSmall__ (default is off)
+![image](https://user-images.githubusercontent.com/42441496/211315397-31e6a366-0cf9-4d59-869f-178beb8dc257.png)
+- Add New ComboBox Selection
+  - Site Build => InBuilding, Outdoor
+  - Site Type => Macro, Small Cell, Pico Cell, DAS, Dot Cell
+  - FWA Option => Non_FWA, FWA_Option1, FWA_Option2, FWA_Option3, FWA_Option4 (Has no connect to any suffix yet)
+![image](https://user-images.githubusercontent.com/42441496/211316035-e7f2c925-ba50-4eec-b659-7a217a749a62.png)
+
+
+
 ## 2023/01/03 @v1.3.8
 > CIQ Audit
 - Set data_only=True (ignore formula) for collecting data from CIQ  
