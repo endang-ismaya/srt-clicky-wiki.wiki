@@ -1,3 +1,8 @@
+## 2023/01/10 @v1.4.0
+> GotIX
+- Add Create MO Script Suffix (Make sure to select the correct profile for suffixes)
+<img src="https://user-images.githubusercontent.com/42441496/211575873-452a65b0-1a09-4b51-b625-96fece096ddc.png" alt="MO Suffix" width="600"/>
+
 ## 2023/01/09 @v1.3.9
 > SRT
 - Add New Step __LteSmall__ (default is off)
