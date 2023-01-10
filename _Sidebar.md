@@ -17,6 +17,6 @@ __Tutorial__
   * [Progress Status](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/GS-vs-GS-Progress-Status)
   * [NRGS Template](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/NRGS-Template)
 
-__Changes logs__
+__Change logs__
 * [2023](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Changes-2023)
 * [2022](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Changes-2022)
