@@ -1,3 +1,7 @@
+## 2023/01/16 @v1.4.4
+> CIQ Audit
+- Update essScLocalId and essScPairId reference to sheet NR CIQ 
+
 ## 2023/01/16 @v1.4.2
 > SRT
 - Add New Step "GPS" (default is on)  
