@@ -1,3 +1,13 @@
+## 2023/01/16 @v1.4.2
+> SRT
+- Add New Step "GPS" (default is on)  
+<img src="https://user-images.githubusercontent.com/42441496/212605607-cdc18600-4d7e-4f87-8ca2-61a4405ee7da.png" alt="GS Step" width="600"/>  
+
+- Add New CIQ Input 
+<img src="https://user-images.githubusercontent.com/42441496/212605744-66ff96ff-320a-4f2c-8b23-bd75e9a1cc78.png" alt="GS Step" width="600"/>
+
+- GS IRS-TODO Update 797-805, 877-882, 885-908
+
 ## 2023/01/10 @v1.4.0
 > GotIX
 - Add Create MO Script Suffix (Make sure to select the correct profile for suffixes)
