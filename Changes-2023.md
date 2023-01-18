@@ -1,3 +1,10 @@
+## 2023/01/18 @v1.4.6
+> CIQ Audit
+- Add NR Intra Relation
+- Add NR Inter Relation
+
+![image](https://user-images.githubusercontent.com/42441496/213153131-fcfe954e-66a1-4895-aea0-345c32dd6c5a.png)
+
 ## 2023/01/17 @v1.4.5
 > SRT
 - Update GS IRS TODO
