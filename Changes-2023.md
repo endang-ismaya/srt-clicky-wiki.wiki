@@ -7,6 +7,9 @@
 - New ClickParser Tab (MORAN/KGUTS Replacement)
 <img src="https://user-images.githubusercontent.com/42441496/214245415-1a5e2219-8536-49b3-bcf4-314adcd66558.png" alt="GS Step" width="800"/>  
 
+- Embedded SystemConstants  
+![image](https://user-images.githubusercontent.com/42441496/214249478-278b0b75-7300-4c73-b702-ed6ec9fb9ddf.png)
+
 
 ## 2023/01/18 @v1.4.6
 > CIQ Audit
