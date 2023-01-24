@@ -1,3 +1,13 @@
+## 2023/01/24 @v1.5.1
+> SRT
+- Update CellFace from Alpha, Beta, etc.. to posCellBearing/Bearing value
+<img src="https://user-images.githubusercontent.com/42441496/214245323-e10c9146-e508-4958-9a83-5a3fd215e9a7.png" alt="GS Step" width="600"/>  
+
+> ClickParser
+- New ClickParser Tab (MORAN/KGUTS Replacement)
+<img src="https://user-images.githubusercontent.com/42441496/214245415-1a5e2219-8536-49b3-bcf4-314adcd66558.png" alt="GS Step" width="800"/>  
+
+
 ## 2023/01/18 @v1.4.6
 > CIQ Audit
 - Add NR Intra Relation
