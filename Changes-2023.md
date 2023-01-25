@@ -1,3 +1,15 @@
+## 2023/01/24 @v1.5.2
+> SRT
+- GS Baseline Update
+
+> ClickParser:
+- JSON Profile Location: C:\irs\srt-clicky\click_parser\profiles
+
+![image](https://user-images.githubusercontent.com/42441496/214626435-ed5d15ea-b971-4321-af49-f229b16ded61.png)
+
+- JSON Profile New Combo Selection
+<img src="https://user-images.githubusercontent.com/42441496/214626794-02b65309-73b9-496c-89d0-148e0e77e580.png" alt="GS Step" width="800"/>  
+
 ## 2023/01/24 @v1.5.1
 > SRT
 - Update CellFace from Alpha, Beta, etc.. to posCellBearing/Bearing value
