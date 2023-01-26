@@ -1,3 +1,7 @@
+## 2023/01/26 @v1.5.3
+> SRT
+- GS Baseline Update
+
 ## 2023/01/25 @v1.5.2
 > SRT
 - GS Baseline Update
