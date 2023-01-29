@@ -1,3 +1,12 @@
+## 2023/01/30 @v1.5.4
+> SRT
+- Remove the "Add SystemContants" and "CIQ to Log" Button
+- Add ESS information from CIQ to CellInfo
+
+<img src="https://user-images.githubusercontent.com/42441496/215354470-e2e1dedb-38f8-45bc-911e-acf0409ed97c.png" alt="GS Step" width="200"/>  
+
+- Update GS Baseline
+
 ## 2023/01/26 @v1.5.3
 > SRT
 - GS Baseline Update
