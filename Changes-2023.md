@@ -1,3 +1,7 @@
+## 2023/01/31 @v1.5.6
+> SRT
+- Update GS Baseline
+
 ## 2023/01/30 @v1.5.4
 > SRT
 - Remove the "Add SystemContants" and "CIQ to Log" Button
