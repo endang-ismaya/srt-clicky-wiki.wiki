@@ -1,3 +1,17 @@
+## 2023/02/02 @v1.5.8
+> RELATION
+- Remove the requirements of the "SRT Template"
+- Update FCN Sources
+1. L_UtranFreqRelation => take from ciq sheet UtranFreqRelation => DONE => OK
+2. L_EUtranFreqRelation -> take from ciq sheet EUtranFreqRelation => DONE => OK
+3. L_GUtranFreqRelation -> take from ciq sheet NR CIQ => DONE => OK
+4. NR_EUtranFreqRelation -> take from ciq sheet EUtranFreqRelation => DONE => OK
+5. NR_NRFreqRelation -> take from ciq sheet NR CIQ => DONE => OK
+6. NR_NREUtrancellRelation -> take from ciq sheet GUtranCellRelation => DONE => OK
+7. L_EUtrancellRelation => take from ciq sheet eUtran NeighRelations => DONE => OK
+8. L_GUtranCellRelation -> take from ciq sheet GUtranCellRelation => DONE => OK
+9. L_NRCellRelation -> take from ciq sheet NR_Intra_Relations/NR_Inter_Relations => DONE => OK
+
 ## 2023/01/31 @v1.5.6
 > SRT
 - Update GS Baseline
