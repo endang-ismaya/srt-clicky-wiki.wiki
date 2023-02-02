@@ -1,3 +1,7 @@
+## 2023/02/02 @v1.5.9
+> RELATION
+- Fix the Bug on GetFCN
+
 ## 2023/02/02 @v1.5.8
 > RELATION
 - Remove the requirements of the "SRT Template"
