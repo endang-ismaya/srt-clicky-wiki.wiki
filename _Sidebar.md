@@ -1,6 +1,7 @@
 __General Information__
 * [Home](https://github.com/endang-ismaya/srt-clicky-wiki/wiki)
 * [Update Notification](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/Update-Notifications)
+* [Installation](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/srt-clicky-installation)
 
 __Tutorial__
 * [SRT Audit](https://github.com/endang-ismaya/srt-clicky-wiki/wiki/SRT-Audit)
