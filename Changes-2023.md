@@ -1,3 +1,7 @@
+## 2023/02/09 @v1.6.0
+> SRT
+- Update GS Baseline
+
 ## 2023/02/02 @v1.5.9
 > RELATION
 - Fix the Bug on GetFCN
