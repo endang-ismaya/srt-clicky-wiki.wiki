@@ -9,7 +9,7 @@
 2. Extract the tool "srt_clicky_v159.zip" anywhere in your drive. The starting program is "srt_clicky_pro.exe" or "srt_clicky.exe"
 <img src="https://user-images.githubusercontent.com/42441496/216616735-4ecf35fd-04aa-40f6-92f0-02eb54fb3db6.png" alt="drawing" width="200"/>
 
-3. If you don't have any of IRS Tool before, it will asked you for the email and password to create a token that will be used for further use. You can enter the email and the password given from the email.
+3. If you don't have any of the IRS Tools before, you will be asked for your email and password to create a token that will be used for further use. You can enter the email and the password given from the email.
 <img src="https://user-images.githubusercontent.com/42441496/216617301-b8a0195c-4d47-4a90-af7b-405e54748fe1.png" alt="drawing" width="400"/>
 
 4. Enter your email and password, the token will be created as "irs_main_settings.json" in "c:\irs" drive. Click Ok, close the Login form, and You can start using the tool by clicking the "srt_clicky_pro.exe" or "srt_clicky.exe"
