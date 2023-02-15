@@ -1,3 +1,8 @@
+## 2023/02/15 @v1.6.1
+> SRT
+- Update GS Baseline
+- Update CIQ_FINAL_TEMPLATE_REVD
+
 ## 2023/02/09 @v1.6.0
 > SRT
 - Update GS Baseline
