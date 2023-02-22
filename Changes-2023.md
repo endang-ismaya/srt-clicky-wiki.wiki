@@ -1,3 +1,9 @@
+## 2023/02/22 @v1.6.2
+> SRT
+- Update GS Baseline
+> Main
+- Fix error when Version Check is failed from the server
+
 ## 2023/02/15 @v1.6.1
 > SRT
 - Update GS Baseline
