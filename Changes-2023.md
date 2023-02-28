@@ -1,3 +1,8 @@
+## 2023/02/28 @v1.6.3
+> SRT
+- Update GS Baseline
+- Fix LteCross::VoicePrio Error
+
 ## 2023/02/22 @v1.6.2
 > SRT
 - Update GS Baseline
