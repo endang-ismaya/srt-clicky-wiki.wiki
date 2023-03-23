@@ -6,6 +6,10 @@
 - Update Tool Security Profile
 
 ## 2023/03/20 @v1.7.0
+> GotIX
+- Update NR_ueMCNrFreqRelProfile
+
+## 2023/03/20 @v1.7.0
 > SRT
 - Update GS Baseline
 
