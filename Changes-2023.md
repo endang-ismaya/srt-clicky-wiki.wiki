@@ -3,7 +3,7 @@
 - Update GS Baseline
 
 ## 2023/03/22 @v1.7.2
-- Update Profiling
+- Update Tool Security Profile
 
 ## 2023/03/20 @v1.7.0
 > SRT
