@@ -5,7 +5,7 @@
 ## 2023/03/22 @v1.7.2
 - Update Tool Security Profile
 
-## 2023/03/20 @v1.7.0
+## 2023/03/21 @v1.7.1
 > GotIX
 - Update NR_ueMCNrFreqRelProfile
 
