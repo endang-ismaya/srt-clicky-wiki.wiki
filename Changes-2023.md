@@ -1,3 +1,14 @@
+## 2023/03/23 @v1.7.3
+> SRT
+- Update GS Baseline
+
+## 2023/03/22 @v1.7.2
+- Update Profiling
+
+## 2023/03/20 @v1.7.0
+> SRT
+- Update GS Baseline
+
 ## 2023/03/14 @v1.6.9
 > SRT
 - Update GS Baseline
