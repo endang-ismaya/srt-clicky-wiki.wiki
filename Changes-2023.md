@@ -1,3 +1,8 @@
+## 2023/04/04 @v1.7.4
+> SRT
+- Update GS Baseline
+- Add RachRootSequence Calculation
+
 ## 2023/03/23 @v1.7.3
 > SRT
 - Update GS Baseline
