@@ -1,3 +1,8 @@
+## 2023/04/10 @v1.7.6
+> SRT
+- Update GS Baseline
+- Update GTA and GVA Cluster Suffixes
+
 ## 2023/04/04 @v1.7.4
 > SRT
 - Update GS Baseline
