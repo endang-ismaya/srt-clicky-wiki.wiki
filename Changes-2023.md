@@ -1,3 +1,8 @@
+## 2023/04/10 @v1.7.7
+> SRT
+- Update GS Baseline
+- Fix Error regarding B66 Freqband on ReportConfigSearch
+
 ## 2023/04/10 @v1.7.6
 > SRT
 - Update GS Baseline
