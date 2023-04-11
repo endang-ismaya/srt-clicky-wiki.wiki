@@ -1,3 +1,8 @@
+## 2023/04/11 @v1.7.8
+> SRT
+- Update GS Baseline
+- Add LteMaster-->EUtranFreqRelation::eutranFreqToQciProfileRelation
+
 ## 2023/04/10 @v1.7.7
 > SRT
 - Update GS Baseline
