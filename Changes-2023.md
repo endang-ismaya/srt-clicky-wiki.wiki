@@ -1,3 +1,11 @@
+## 2023/04/15 @v1.8.1
+> SRT
+- EUtranFreqRelation::qQualMinRsrqCe default to 0
+
+## 2023/04/13 @v1.8.0
+> SRT
+- Update GS Baseline
+
 ## 2023/04/12 @v1.7.9
 > SRT
 - Update GS Baseline
