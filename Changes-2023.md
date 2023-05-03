@@ -1,3 +1,8 @@
+## 2023/04/15 @v1.8.4
+> SRT
+- Update GS
+- Add Market Combobox 
+
 ## 2023/04/15 @v1.8.1
 > SRT
 - EUtranFreqRelation::qQualMinRsrqCe default to 0
