@@ -1,3 +1,7 @@
+## 2023/05/04 @v1.8.5
+> SRT
+- Update GS for LteSmall
+
 ## 2023/05/03 @v1.8.4
 > SRT
 - Update GS
