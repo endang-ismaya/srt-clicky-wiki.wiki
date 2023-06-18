@@ -1,3 +1,7 @@
+## 2023/06/18 @v197
+> SRT
+- Update GS for LteMaster
+
 ## 2023/06/15 - 2023/06/16 @v1.9.4/1.9.5
 > SRT
 - Update GS for LteMaster
