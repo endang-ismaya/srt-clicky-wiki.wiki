@@ -1,3 +1,7 @@
+## 2023/06/20 @v198
+> SRT
+- Update GS for LteENDC
+
 ## 2023/06/18 @v197
 > SRT
 - Update GS for LteMaster
