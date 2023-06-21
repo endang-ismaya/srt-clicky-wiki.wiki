@@ -1,3 +1,7 @@
+## 2023/06/21 @v199
+> SRT
+- Update GS for NRGS (Line 2-12, 18, 43)
+
 ## 2023/06/20 @v198
 > SRT
 - Update GS for LteENDC
