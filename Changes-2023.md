@@ -1,3 +1,7 @@
+## 2023/06/22 @v200
+> GoTix
+- Update json and suffix for UeMCEUtranFreqRelProfile
+
 ## 2023/06/21 @v199
 > SRT
 - Update GS for NRGS (Line 2-12, 18, 43)
