@@ -1,3 +1,7 @@
+## 2023/06/26 @v201
+> SRT
+- Update GS for LteMaster Line 214-235, NRGS Line 19 - 24
+
 ## 2023/06/22 @v200
 > GoTix
 - Update json and suffix for UeMCEUtranFreqRelProfile
