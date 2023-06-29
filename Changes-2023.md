@@ -1,3 +1,8 @@
+## 2023/06/28 @v203
+> SRT
+- Update GS for LteMaster
+- Update GS for LteCross--> EUtranFreqRelation::connectedModeMobilityPrio
+
 ## 2023/06/26 @v201
 > SRT
 - Update GS for LteMaster Line 214-235, NRGS Line 19 - 24
