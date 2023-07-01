@@ -1,3 +1,8 @@
+## 2023/07/01 @v205
+> SRT
+- Update GS for NRGS--> Line 44-60
+- Update GS for LteCross--> Line 51-65
+
 ## 2023/06/28 @v203
 > SRT
 - Update GS for LteMaster
