@@ -1,3 +1,12 @@
+## 2023/07/01 @v212
+> SRT
+- Add PRV Selection
+- Add CSD Selection
+- Add ER Selection
+- Add CMA Selection
+- Remove Steps: FixedZoneN78, pico, Netco, MOCN, AggresiveOutback
+- Add Steps: CBIF, Event
+
 ## 2023/07/01 @v205
 > SRT
 - Update GS for NRGS--> Line 44-60
