@@ -1,3 +1,24 @@
+## 2023/11/05 @v222
+> SRT
+- Update: Event, LteMaster, CBIF
+
+## 2023/11/05 @v221
+> SRT
+- Update: NRGS, CBIF
+
+## 2023/11/02 @v220
+> SRT
+- update NRGS: NRCellCU, NRCellDU, SystemConstant
+
+## 2023/11/02 @v219
+> SRT
+- Fix error ReportConfigEUtraInterFreqLb
+
+## 2023/11/01 @v218
+> SRT
+- Update LteMaster
+- Update LteENDC
+
 ## 2023/10/06 @v217
 > SRT
 - Update TODO CBIF
