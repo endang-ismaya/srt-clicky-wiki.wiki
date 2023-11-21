@@ -1,3 +1,21 @@
+## 2023/11/21 @v230
+> MO Profile
+- Add New Feature 'MO Profile'
+  - Create 'Get Site Tech'
+  - Create 'NR Profile'
+
+## 2023/11/15 @v226
+> SRT
+- Update: LteCross
+
+## 2023/11/14 @v225
+> SRT
+- Update: NRGS, CBIF, LteENDC, LteCross
+
+## 2023/11/12 @v224
+> SRT
+- Update: NRGS
+
 ## 2023/11/11 @v223
 > SRT
 - Update: LteMaster, CBIF
